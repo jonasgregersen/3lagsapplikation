@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/jonasgregersen/RiderProjects/3-lags-applikation/DTO/wwwroot/background.png",
+      "PackagePath": "staticwebassets/background.png"
+    },
+    {
+      "Id": "/Users/jonasgregersen/RiderProjects/3-lags-applikation/DTO/wwwroot/exampleJsInterop.js",
+      "PackagePath": "staticwebassets/exampleJsInterop.js"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.DTO.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.DTO.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.DTO.props",
+      "PackagePath": "build\\DTO.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.DTO.props",
+      "PackagePath": "buildMultiTargeting\\DTO.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.DTO.props",
+      "PackagePath": "buildTransitive\\DTO.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

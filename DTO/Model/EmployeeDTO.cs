@@ -1,0 +1,26 @@
+namespace DTO.Model;
+using EmployeeDataAccess;
+
+public class EmployeeDTO
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+    
+    public int YearsEmployed { get; set; }
+
+
+    public static class EmployeeMapper
+    {
+        public static EmployeeDTO ToDTO(EmployeeDataAccess.Model.Employee e)
+        {
+            if (e == null) return null;
+
+            return new EmployeeDTO
+            {
+                Id = e.Id,
+                Name = e.Name,
+                YearsEmployed = e.YearsEmployed
+            };
+        }
+    }
+}

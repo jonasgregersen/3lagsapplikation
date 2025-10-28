@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/jonasgregersen/RiderProjects/3-lags-applikation/EmployeeDataAccess/wwwroot/background.png",
+      "PackagePath": "staticwebassets/background.png"
+    },
+    {
+      "Id": "/Users/jonasgregersen/RiderProjects/3-lags-applikation/EmployeeDataAccess/wwwroot/exampleJsInterop.js",
+      "PackagePath": "staticwebassets/exampleJsInterop.js"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.EmployeeDataAccess.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.EmployeeDataAccess.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.EmployeeDataAccess.props",
+      "PackagePath": "build\\EmployeeDataAccess.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.EmployeeDataAccess.props",
+      "PackagePath": "buildMultiTargeting\\EmployeeDataAccess.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.EmployeeDataAccess.props",
+      "PackagePath": "buildTransitive\\EmployeeDataAccess.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
