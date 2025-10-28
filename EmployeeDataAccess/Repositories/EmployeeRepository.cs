@@ -23,4 +23,13 @@ public class EmployeeRepository
         _context.Employees.Add(employee);
         _context.SaveChanges();
     }
+
+    public void EditEmployee(int id, string name, int yearsEmployed)
+    {
+        var employee = GetEmployeeById(id);
+        employee.Name = name;
+        employee.YearsEmployed = yearsEmployed;
+        _context.Employees.Update(employee);
+        _context.SaveChanges();
+    }
 }

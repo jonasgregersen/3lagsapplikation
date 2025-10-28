@@ -1,3 +1,5 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace EmployeeDataAccess.Model;
 public class Employee
 {

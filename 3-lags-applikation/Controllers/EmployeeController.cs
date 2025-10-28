@@ -24,10 +24,17 @@ public class EmployeeController : Controller
        
         return View(_bll.GetAllEmployees());
     }
+
     [HttpGet]
+    public IActionResult Find(int id)
+    {
+        return View(_bll.GetEmployee(id));
+    }
+    [HttpPost]
     public IActionResult Find(IFormCollection collection)
     {
-        var id = int.Parse(collection["id"]);
+        var id = Convert.ToInt32(collection["id"]);
+        Console.WriteLine("Fundet medarbejder: " + id);
         return View(_bll.GetEmployee(id));
     }
 
@@ -42,6 +49,22 @@ public class EmployeeController : Controller
         var name = collection["name"];
         var yearsEmployed = collection["yearsEmployed"];
         _bll.CreateEmployee(name, int.Parse(yearsEmployed));
+        return View("Index", _bll.GetAllEmployees());
+    }
+
+    [HttpGet]
+    public IActionResult Edit(int id)
+    {
+        return View(_bll.GetEmployee(id));
+    }
+
+    [HttpPost]
+    public IActionResult Edit(IFormCollection collection)
+    {
+        var name = collection["name"];
+        var yearsEmployed = collection["yearsEmployed"];
+        var id = Convert.ToInt32(collection["id"]);
+        _bll.EditEmployee(id, name, int.Parse(yearsEmployed));
         return View("Index", _bll.GetAllEmployees());
     }
 

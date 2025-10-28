@@ -38,5 +38,10 @@ namespace BusinessLogic
         {
             _repository.CreateEmployee(name, yearsEmployed);
         }
+
+        public void EditEmployee(int id, string name, int yearsEmployed)
+        {
+            _repository.EditEmployee(id, name, yearsEmployed);
+        }
     }
 }

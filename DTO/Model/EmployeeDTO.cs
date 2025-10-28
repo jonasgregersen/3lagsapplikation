@@ -1,8 +1,13 @@
+using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
+
 namespace DTO.Model;
 using EmployeeDataAccess.Model;
 
 public class EmployeeDTO
 {
+    [Editable(false)]
+    [ReadOnly(true)]
     public int Id { get; set; }
     public string Name { get; set; }
     

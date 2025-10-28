@@ -1,0 +1,11 @@
+@model DTO.Model.EmployeeDTO
+
+@using (Html.BeginForm("Edit", "Employee", FormMethod.Post)) {
+    @Html.Label("Name")
+    @Html.TextBox("name")
+    <br/>
+    @Html.Label("Years Employed")
+    @Html.TextBox("yearsEmployed")
+    @Html.Hidden("id")<br/>
+    <input type="submit" value="Edit" />
+}
