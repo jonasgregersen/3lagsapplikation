@@ -2,8 +2,6 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3-lags-applikation", "3-lags-applikation\3-lags-applikation.csproj", "{35F560BE-37A2-44B5-9DD1-8940C44B91BD}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Presentation", "Presentation\Presentation.csproj", "{17A6FD44-98F4-4A84-9A2B-16F78E14B60C}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Business", "Business\Business.csproj", "{0921427E-55C9-4F39-A352-366A50AC940B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeDataAccess", "EmployeeDataAccess\EmployeeDataAccess.csproj", "{E36C866A-A87D-42F8-A9CE-3F3C311994BE}"
@@ -20,10 +18,6 @@ Global
 		{35F560BE-37A2-44B5-9DD1-8940C44B91BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{35F560BE-37A2-44B5-9DD1-8940C44B91BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{35F560BE-37A2-44B5-9DD1-8940C44B91BD}.Release|Any CPU.Build.0 = Release|Any CPU
-		{17A6FD44-98F4-4A84-9A2B-16F78E14B60C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{17A6FD44-98F4-4A84-9A2B-16F78E14B60C}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{17A6FD44-98F4-4A84-9A2B-16F78E14B60C}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{17A6FD44-98F4-4A84-9A2B-16F78E14B60C}.Release|Any CPU.Build.0 = Release|Any CPU
 		{0921427E-55C9-4F39-A352-366A50AC940B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{0921427E-55C9-4F39-A352-366A50AC940B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0921427E-55C9-4F39-A352-366A50AC940B}.Release|Any CPU.ActiveCfg = Release|Any CPU

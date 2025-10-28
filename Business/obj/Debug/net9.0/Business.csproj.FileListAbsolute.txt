@@ -40,3 +40,4 @@
 /Users/jonasgregersen/RiderProjects/3-lags-applikation/Business/obj/Debug/net9.0/Business.pdb
 /Users/jonasgregersen/RiderProjects/3-lags-applikation/Business/obj/Debug/net9.0/Business.genruntimeconfig.cache
 /Users/jonasgregersen/RiderProjects/3-lags-applikation/Business/obj/Debug/net9.0/ref/Business.dll
+/Users/jonasgregersen/RiderProjects/3-lags-applikation/Business/obj/Debug/net9.0/Business.sourcelink.json

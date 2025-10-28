@@ -16,6 +16,12 @@ public class Employee
         YearsEmployed = yearsEmployed;
     }
 
+    public Employee(string name, int yearsEmployed)
+    {
+        this.Name = name;
+        YearsEmployed = yearsEmployed;
+    }
+
     public Employee()
     {
     }

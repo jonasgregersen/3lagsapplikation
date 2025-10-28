@@ -1,5 +1,5 @@
 namespace DTO.Model;
-using EmployeeDataAccess;
+using EmployeeDataAccess.Model;
 
 public class EmployeeDTO
 {
@@ -16,6 +16,17 @@ public class EmployeeDTO
             if (e == null) return null;
 
             return new EmployeeDTO
+            {
+                Id = e.Id,
+                Name = e.Name,
+                YearsEmployed = e.YearsEmployed
+            };
+        }
+        public static Employee ToEmployee(EmployeeDataAccess.Model.Employee e)
+        {
+            if (e == null) return null;
+
+            return new Employee
             {
                 Id = e.Id,
                 Name = e.Name,

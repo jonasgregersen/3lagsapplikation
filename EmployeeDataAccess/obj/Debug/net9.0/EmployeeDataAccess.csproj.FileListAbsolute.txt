@@ -31,3 +31,4 @@
 /Users/jonasgregersen/RiderProjects/3-lags-applikation/EmployeeDataAccess/obj/Debug/net9.0/EmployeeDataAccess.pdb
 /Users/jonasgregersen/RiderProjects/3-lags-applikation/EmployeeDataAccess/obj/Debug/net9.0/EmployeeDataAccess.genruntimeconfig.cache
 /Users/jonasgregersen/RiderProjects/3-lags-applikation/EmployeeDataAccess/obj/Debug/net9.0/ref/EmployeeDataAccess.dll
+/Users/jonasgregersen/RiderProjects/3-lags-applikation/EmployeeDataAccess/obj/Debug/net9.0/EmployeeDataAccess.sourcelink.json

@@ -1,0 +1,19 @@
+﻿@model List<EmployeeDataAccess.Model.Employee>
+
+@for (int i = 0; i < Model.Count; i++)
+{
+    <p>@Model[i].Id @Model[i].Name @Model[i].YearsEmployed</p>
+}
+
+<a href="/Employee/Create">Create</a>
+
+@using (Html.BeginForm("Find", "Employee", FormMethod.Get))
+{
+    @Html.Label("ID: ")
+    @Html.TextBox("id")
+    <button type="submit">Find</button>
+}
+
+
+
+
